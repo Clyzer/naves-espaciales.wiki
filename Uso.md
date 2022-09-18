@@ -1,3 +1,4 @@
+## Página principal
 ![](https://github.com/Clyzer/naves-espaciales/blob/master/frontend/public/images/captura.png?raw=true)
 
 - En la página principal puedes ver la tabla de lanzaderas, puedes moverte entre los tipos de naves espaciales dándole clic a los botones "<" y ">"
@@ -6,6 +7,7 @@
   - Al escribir en el buscador se irán filtrando las diferentes naves espaciales por Nombre, Combustible, País o Actividad según lo prefieras
   - Abajo de la tabla puedes elegir el número de filas por páginas y también moverte entre estas
 
+## Creador de naves espaciales
 ![](https://github.com/Clyzer/naves-espaciales/blob/master/frontend/public/images/capturacreador.png?raw=true)
 
 - En el menú de arriba al darle clic a Agregar nave accederás a una página de creación de naves espaciales
