@@ -3,4 +3,3 @@
 ### ¡Bienvenido a la wiki de esta herramienta de clasificación de naves espaciales!
 
 Utiliza el menú de la derecha para moverte por los diferentes artículos =>
-
