@@ -1,0 +1,1 @@
+¡Bienvenido a la wiki de esta herramienta de clasificación de naves espaciales!
