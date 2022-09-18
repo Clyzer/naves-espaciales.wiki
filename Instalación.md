@@ -1,3 +1,19 @@
+
+## Requisitos previos
+
+* postgreSQL
+  https://www.postgresql.org/download/
+* nodejs
+  https://nodejs.org/en/download/
+* react
+  ```sh
+  npm install react@latest -g
+  ```
+* express
+  ```sh
+  npm install express@latest -g
+  ```
+
 ## Instalación
 
 1. Clonar el repositorio en tu IDE favorito o con la consola
